@@ -12,10 +12,19 @@ import java.util.List;
 
 public interface Evaluator {
 
-    // List of terminal symbols in decreasing order of precedence
+    /** Binary operators in the order in which the evaluator applies them. */
     List<Character> terminalSymbols = new ArrayList<>(){{
         add('^'); add('/'); add('*'); add('-'); add('+');
     }};
 
+    /**
+     * Evaluates an expression and formats its complex result.
+     *
+     * @param equation the expression to evaluate
+     * @param precision the number of fractional digits used for rounding
+     * @param verbose whether to print intermediate calculations
+     * @return the formatted result
+     * @throws Exception if the expression cannot be evaluated
+     */
     String evaluateEquation(String equation,int precision, boolean verbose) throws Exception;
 }
