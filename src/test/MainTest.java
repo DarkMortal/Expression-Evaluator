@@ -125,6 +125,13 @@ class MainTest {
         }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8).trim().split("\n")).map(String::trim).toArray());
     }
 
+    @Test
+    void baseTenLogOfImaginaryUnit() {
+        Complex result = new Complex(0, 1).log(10);
+        assertEquals(0.0, result.real(), 1e-12);
+        assertEquals(Math.PI / (2 * Math.log(10)), result.imaginary(), 1e-12);
+    }
+
     @Order(5)
     @Test
     void TestWithoutVerbose2() throws Exception {

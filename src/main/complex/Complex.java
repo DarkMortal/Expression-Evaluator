@@ -126,7 +126,7 @@ public record Complex(double real, double imaginary) implements complex.ComplexI
      */
     public Complex log(double base) {
         if(base == 10)
-            return new Complex(Math.log10(mod()), arg() / Math.log10(base));
+            return new Complex(Math.log10(mod()), arg() / Math.log(base));
         return new Complex(Math.log(mod()) / Math.log(base), arg() / Math.log(base));
     }
 
