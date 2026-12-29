@@ -116,7 +116,7 @@ public class ExpressionEvaluator implements Evaluator {
      * @param equation String repesentation of the equation
      * @param verbose Whether or not to show the computation
      * @return Resultant Complex number
-     * @throws Exception
+     * @throws Exception if the expression cannot be evaluated
      */
     public Complex complexEvaluator(String equation, boolean verbose) throws Exception {
         if (equation == null || equation.isEmpty())
@@ -238,14 +238,7 @@ public class ExpressionEvaluator implements Evaluator {
 
         return operands.getFirst();
     }
-    /**
-     * Wrapper for <b>complexEvaluator</b> function
-     * @param equation String repesentation of the equation
-     * @param precision Precision of fractional part of the real and imaginary values
-     * @param verbose Whether or not to show the computation
-     * @return String value representing the result
-     * @throws Exception
-     */
+    @Override
     public String evaluateEquation(String equation,int precision, boolean verbose) throws Exception {
         return this.complexEvaluator(equation, verbose).toString(precision);
     }
