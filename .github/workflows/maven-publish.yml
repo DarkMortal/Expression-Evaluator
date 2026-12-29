@@ -23,6 +23,6 @@ jobs:
           java-version: '21'
           distribution: 'adopt'
       - name: Publish package
-        run: mvn --batch-mode deploy
+        run: mvn --batch-mode deploy -X
         env:
           GITHUB_TOKEN: ${{ secrets.JAVA_MAVEN_ACCESS_TOKEN }}
