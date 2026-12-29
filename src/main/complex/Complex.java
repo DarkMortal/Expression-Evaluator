@@ -90,7 +90,8 @@ public record Complex(double real, double imaginary) implements complex.ComplexI
 
     @Override
     public Complex log(double base) {
-        return new Complex(Math.log(mod()) / Math.log(base), arg() / Math.log(base));
+        double base_ = Math.log(base);
+        return new Complex(Math.log(mod()) / base_, arg() / base_);
     }
 
     @Override
