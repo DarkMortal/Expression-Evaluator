@@ -79,7 +79,8 @@ class MainTest {
             "Evaluating : (-0.5 - 1.54i) + (-0.81 + 0.59i)",
             "Evaluating : (-1.31 - 0.95i) + (0.31 + 0.95i)",
             "Evaluating : -1.0 + 1.0"
-        }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8).trim().split("\n")).map(String::trim).toArray());
+        }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8)
+                .trim().split("\n")).map(String::trim).toArray());
     }
 
     @Order(3)
@@ -98,7 +99,8 @@ class MainTest {
             "Evaluating : 2.0 * (0.45 + 1.05i)",
             "Evaluating : (0.9 + 2.10i) * (1.42 - 0.33i)",
             "Evaluating : (1.98 + 2.67i) - (1.98 + 2.67i)"
-        }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8).trim().split("\n")).map(String::trim).toArray());
+        }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8)
+                .trim().split("\n")).map(String::trim).toArray());
     }
 
     @Order(4)
@@ -122,7 +124,8 @@ class MainTest {
             "Evaluating : (0.45 + 1.05i) - (0.14 + 0.77i)",
             "Evaluating : cos((0.32 + 0.28i))",
             "Evaluating : (0.9 + 1.25i) + (0.99 - 0.09i)",
-        }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8).trim().split("\n")).map(String::trim).toArray());
+        }, Arrays.stream(outContent.toString(StandardCharsets.UTF_8)
+                .trim().split("\n")).map(String::trim).toArray());
     }
 
     @Test
